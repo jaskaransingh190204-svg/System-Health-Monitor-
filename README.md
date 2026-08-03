@@ -1,6 +1,5 @@
-This is my first project.
-
 ## System Health Monitor
+> This is my first project.
 
 ## Description
 System Health Monitor is a Bash script that displays important system information such as CPU usage, memory usage, disk usage, and system uptime. It helps users quickly check the health of their Linux system from the terminal.
@@ -22,3 +21,7 @@ System Health Monitor is a Bash script that displays important system informatio
 chmod +x monitor.sh
 ./monitor.sh
 ```
+
+## Author
+
+Jaskaran Singh
